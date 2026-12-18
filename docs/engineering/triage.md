@@ -4,7 +4,7 @@
 
 It is only for issues **you didn't create**. That means raw bug reports, incoming feature requests, or an external pull request that arrived unannounced: work that came into the tracker from outside, in whatever shape the reporter left it. [Tickets](https://www.aihero.dev/ai-coding-dictionary/ticket) from [to-tickets](https://aihero.dev/skills-to-tickets) are already agent-ready, so if you run `triage` over them, you waste the work. The rule is simple: `/triage` is only for incoming issues, not for issues you created yourself.
 
-It also differs from labelling by hand because it recommends and then waits. It gives you its category and state call with reasoning, plus what it found in the codebase, and applies nothing until you tell it to.
+It also differs from labelling by hand because it recommends and then waits. It gives you the stakes of the issue in three short lines (the problem as a user sees it, the impact, and its recommendation), then its category and state call, and applies nothing until you tell it to.
 
 ## When to reach for it
 
@@ -98,7 +98,7 @@ Yes. The tracker is config, not a hard-coded assumption. People run it against L
 ## It's working if
 
 - Every item it touches ends with exactly one category role and one state role, never zero, and never two conflicting states.
-- It gives you a recommendation with reasoning and stops. It does not relabel the issue and move on.
+- It gives you the problem, the impact and a recommendation in plain terms, with no function names or paths, and stops. It does not relabel the issue and move on.
 - It reproduced the bug, or checked out and ran the PR, before anything reached `ready-for-agent`.
 - The briefs it writes name types and behaviours, and contain no file paths and no line numbers.
 - When a request you rejected six months ago comes back, it tells you and quotes the old reason instead of triaging it again.
