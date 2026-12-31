@@ -1,7 +1,6 @@
 ---
 name: triage
-description: Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.
-disable-model-invocation: true
+description: Per-issue triage procedure. Moves an issue or external PR through the triage roles, verifies the claim, grills if needed, writes the agent-ready brief. Use when the user asks to triage, or when the triager skill calls for it.
 ---
 
 # Triage
